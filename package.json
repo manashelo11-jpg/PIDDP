@@ -1,0 +1,27 @@
+{
+  "name": "protein-network-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "launch": "next dev -p 3000"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "cytoscape": "^3.29.2",
+    "react-cytoscapejs": "^2.0.0",
+    "lucide-react": "^0.378.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/cytoscape": "^3.21.2"
+  }
+}
